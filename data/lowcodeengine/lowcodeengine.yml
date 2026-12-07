@@ -1,0 +1,9 @@
+name: "LowCodeEngine"
+description: "Alibaba's open-source engine for building low-code design platforms with drag-and-drop page editing."
+source_url: "https://lowcode-engine.cn/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/lowcode-engine.cn.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lowcode-engine.cn/>\n- Repository: <https://github.com/alibaba/lowcode-engine>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

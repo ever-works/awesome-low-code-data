@@ -1,0 +1,9 @@
+name: "YepCode"
+description: "Developer platform for building and running AI-powered integrations, with code (including AI-generated code) executed in secure sandboxes with secrets, logs and audit trails."
+source_url: "https://yepcode.io/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/yepcode.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://yepcode.io/>\n"
+updated_at: "2026-12-07 17:29"

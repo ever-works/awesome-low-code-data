@@ -1,0 +1,11 @@
+name: "Activepieces"
+description: "Open-source automation platform with a no-code builder and a library of integrations called pieces."
+source_url: "https://www.activepieces.com/"
+category: "Workflow Automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.activepieces.com.ico"
+markdown: "## Details\n\n- Builds: Workflows\n- Deployment: Cloud, self-hosted\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.activepieces.com/>\n- Repository: <https://github.com/activepieces/activepieces>\n"
+updated_at: "2026-12-07 17:29"

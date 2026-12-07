@@ -1,0 +1,9 @@
+name: "Azure Logic Apps"
+description: "Azure service for building workflows with a designer and a large connector catalog, running serverlessly."
+source_url: "https://azure.microsoft.com/en-us/products/logic-apps"
+category: "Workflow Automation"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://azure.microsoft.com/en-us/products/logic-apps>\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "SAP Build"
+description: "SAP suite that covers low-code app development, workflow automation and portals for staff and customers."
+source_url: "https://www.sap.com/products/technology-platform/build.html"
+category: "Enterprise Low-Code"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.sap.com/products/technology-platform/build.html>\n"
+updated_at: "2026-12-07 17:29"

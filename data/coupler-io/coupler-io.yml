@@ -1,0 +1,9 @@
+name: "Coupler.io"
+description: "Data integration tool that pulls business data into spreadsheets and BI tools."
+source_url: "https://www.coupler.io/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.coupler.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.coupler.io/>\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,9 @@
+name: "LiveCode"
+description: "Cross-platform development tool with an English-like scripting language for desktop, mobile and web apps."
+source_url: "https://livecode.com/"
+category: "Low-Code Application Platforms"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/livecode.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://livecode.com/>\n"
+updated_at: "2026-12-07 17:29"

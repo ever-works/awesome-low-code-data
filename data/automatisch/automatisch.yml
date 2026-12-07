@@ -1,0 +1,10 @@
+name: "Automatisch"
+description: "Open-source business automation tool that can be self-hosted as an alternative to Zapier-style services."
+source_url: "https://automatisch.io/"
+category: "Workflow Automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/automatisch.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://automatisch.io/>\n- Repository: <https://github.com/automatisch/automatisch>\n"
+updated_at: "2026-12-07 17:29"

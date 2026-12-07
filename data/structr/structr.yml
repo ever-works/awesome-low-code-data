@@ -1,0 +1,10 @@
+name: "Structr"
+description: "Software development company that builds custom applications with Structr, a low-code platform on a graph database, and AI."
+source_url: "https://structr.com/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "backend"
+icon_url: "https://icons.duckduckgo.com/ip3/structr.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://structr.com/>\n- Repository: <https://github.com/structr/structr>\n\nLicense: GPL-3.0-or-later OR AGPL-3.0-or-later.\n"
+updated_at: "2026-12-07 17:29"

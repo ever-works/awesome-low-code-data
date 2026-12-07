@@ -1,0 +1,9 @@
+name: "Formspree"
+description: "Form backend that receives submissions from static HTML forms."
+source_url: "https://formspree.io/"
+category: "Form & Portal Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/formspree.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://formspree.io/>\n"
+updated_at: "2026-12-07 17:29"

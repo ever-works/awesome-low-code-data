@@ -1,0 +1,34 @@
+- id: ai-powered
+  name: "AI-Powered"
+- id: api
+  name: "API"
+- id: backend
+  name: "Backend"
+- id: bpmn
+  name: "BPMN"
+- id: enterprise
+  name: "Enterprise"
+- id: free-plan
+  name: "Free Plan"
+- id: freemium
+  name: "Freemium"
+- id: headless-cms
+  name: "Headless CMS"
+- id: iot
+  name: "IoT"
+- id: java
+  name: "Java"
+- id: open-source
+  name: "Open Source"
+- id: paid
+  name: "Paid"
+- id: python
+  name: "Python"
+- id: react
+  name: "React"
+- id: rpa
+  name: "RPA"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: source-available
+  name: "Source Available"

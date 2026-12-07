@@ -1,0 +1,9 @@
+name: "Typeform"
+description: "Form and survey builder known for one-question-at-a-time layouts."
+source_url: "https://www.typeform.com/"
+category: "Form & Portal Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.typeform.com.ico"
+markdown: "## Details\n\n- Builds: Forms\n- Deployment: Cloud\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.typeform.com/>\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "Rows"
+description: "Spreadsheet tool that uses AI to answer plain-language questions about data gathered from more than 50 sources, such as bank accounts, databases, PDFs and analytics tools."
+source_url: "https://rows.com/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/rows.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://rows.com/>\n"
+updated_at: "2026-12-07 17:29"

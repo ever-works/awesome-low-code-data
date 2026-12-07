@@ -1,0 +1,10 @@
+name: "Rork"
+description: "AI builder for native iPhone apps in Swift, native Android apps in Kotlin and for web apps, with publishing to the App Store and Google Play."
+source_url: "https://rork.com/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/rork.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://rork.com/>\n"
+updated_at: "2026-12-07 17:29"

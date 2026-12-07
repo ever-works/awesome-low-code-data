@@ -1,0 +1,10 @@
+name: "Shuffle"
+description: "Open-source security automation platform with a visual workflow editor."
+source_url: "https://shuffler.io/"
+category: "Workflow Automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/shuffler.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shuffler.io/>\n- Repository: <https://github.com/Shuffle/Shuffle>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "Mendix"
+description: "Siemens-owned low-code platform for building business apps with visual models, collaborative tooling and cloud deployment options."
+source_url: "https://www.mendix.com/"
+category: "Enterprise Low-Code"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mendix.com.ico"
+markdown: "## Details\n\n- Builds: Web apps, mobile apps\n- Deployment: Cloud, private cloud\n\n## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.mendix.com/>\n"
+updated_at: "2026-12-07 17:29"

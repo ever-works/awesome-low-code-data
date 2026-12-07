@@ -1,0 +1,10 @@
+name: "Rasa"
+description: "Conversational AI platform with an open-source framework for building assistants that run in your own environment."
+source_url: "https://rasa.com/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "open-source"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/rasa.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rasa.com/>\n- Repository: <https://github.com/RasaHQ/rasa>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

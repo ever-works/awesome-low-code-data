@@ -1,0 +1,10 @@
+name: "Replit"
+description: "Online development environment with an AI agent that builds and hosts apps from natural-language descriptions."
+source_url: "https://replit.com/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/replit.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://replit.com/>\n"
+updated_at: "2026-12-07 17:29"

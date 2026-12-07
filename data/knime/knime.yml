@@ -1,0 +1,9 @@
+name: "KNIME"
+description: "Visual data analytics platform with an open-source workbench for building workflows from nodes."
+source_url: "https://www.knime.com/"
+category: "Open-Source Low-Code"
+tags:
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.knime.com.ico"
+markdown: "## Links\n\n- Website: <https://www.knime.com/>\n"
+updated_at: "2026-12-07 17:29"

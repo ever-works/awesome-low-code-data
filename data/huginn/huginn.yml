@@ -1,0 +1,10 @@
+name: "Huginn"
+description: "Self-hosted system of agents that watch the web and act on your behalf, similar to a personal automation engine."
+source_url: "https://github.com/huginn/huginn"
+category: "Workflow Automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/huginn/huginn>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

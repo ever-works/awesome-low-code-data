@@ -1,0 +1,9 @@
+name: "Convertigo"
+description: "Open-source low-code and no-code platform for building web and mobile apps with a visual studio."
+source_url: "https://www.convertigo.com/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.convertigo.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.convertigo.com/>\n- Repository: <https://github.com/convertigo/convertigo>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,9 @@
+name: "SeaTable"
+description: "Spreadsheet-database hybrid with views, automation and scripting, available as cloud or self-hosted."
+source_url: "https://seatable.com/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/seatable.com.ico"
+markdown: "## Links\n\n- Website: <https://seatable.com/>\n"
+updated_at: "2026-12-07 17:29"

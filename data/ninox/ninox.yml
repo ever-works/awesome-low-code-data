@@ -1,0 +1,9 @@
+name: "Ninox"
+description: "Low-code database builder for creating custom business apps with scripting on cloud or local."
+source_url: "https://ninox.com/en"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/ninox.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://ninox.com/en>\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "Rivet"
+description: "Open-source visual programming environment for building AI agents and prompt chains."
+source_url: "https://rivet.ironcladapp.com/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/rivet.ironcladapp.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rivet.ironcladapp.com/>\n- Repository: <https://github.com/Ironclad/rivet>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

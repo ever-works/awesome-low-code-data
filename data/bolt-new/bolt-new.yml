@@ -1,0 +1,10 @@
+name: "Bolt.new"
+description: "StackBlitz tool for prompting, editing and deploying full-stack web apps in the browser."
+source_url: "https://bolt.new/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/bolt.new.ico"
+markdown: "## Details\n\n- Builds: Web apps\n- Deployment: Cloud\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bolt.new/>\n"
+updated_at: "2026-12-07 17:29"

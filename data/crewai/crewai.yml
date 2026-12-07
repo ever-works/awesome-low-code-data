@@ -1,0 +1,10 @@
+name: "CrewAI"
+description: "Framework and platform for orchestrating teams of AI agents, with a visual builder for enterprise use."
+source_url: "https://www.crewai.com/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.crewai.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.crewai.com/>\n- Repository: <https://github.com/crewAIInc/crewAI>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,9 @@
+name: "Estuary"
+description: "Managed platform that runs CDC, ETL and streaming pipelines and moves data to warehouses, lakes and AI apps. Formerly named Estuary Flow."
+source_url: "https://estuary.dev/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/estuary.dev.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://estuary.dev/>\n"
+updated_at: "2026-12-07 17:29"

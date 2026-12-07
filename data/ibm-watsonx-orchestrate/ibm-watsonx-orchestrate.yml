@@ -1,0 +1,10 @@
+name: "IBM watsonx Orchestrate"
+description: "IBM product for building and managing AI agents and automations across business apps."
+source_url: "https://www.ibm.com/products/watsonx-orchestrate"
+category: "Chatbot & Agent Builders"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ibm.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.ibm.com/products/watsonx-orchestrate>\n"
+updated_at: "2026-12-07 17:29"

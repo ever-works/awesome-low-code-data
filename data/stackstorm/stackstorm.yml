@@ -1,0 +1,10 @@
+name: "StackStorm"
+description: "Event-driven automation platform that connects infrastructure and tools through rules and workflows."
+source_url: "https://stackstorm.com/"
+category: "Workflow Automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/stackstorm.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://stackstorm.com/>\n- Repository: <https://github.com/StackStorm/st2>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

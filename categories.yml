@@ -1,0 +1,24 @@
+- id: low-code-application-platforms
+  name: "Low-Code Application Platforms"
+- id: no-code-app-builders
+  name: "No-Code App Builders"
+- id: workflow-automation
+  name: "Workflow Automation"
+- id: database-and-spreadsheet-apps
+  name: "Database & Spreadsheet Apps"
+- id: mobile-app-builders
+  name: "Mobile App Builders"
+- id: internal-tool-builders
+  name: "Internal Tool Builders"
+- id: ai-app-builders
+  name: "AI App Builders"
+- id: open-source-low-code
+  name: "Open-Source Low-Code"
+- id: form-and-portal-builders
+  name: "Form & Portal Builders"
+- id: enterprise-low-code
+  name: "Enterprise Low-Code"
+- id: website-and-landing-page-builders
+  name: "Website & Landing Page Builders"
+- id: chatbot-and-agent-builders
+  name: "Chatbot & Agent Builders"

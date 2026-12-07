@@ -1,0 +1,10 @@
+name: "Rundeck"
+description: "Runbook automation tool with a web console for scheduling and running operations jobs."
+source_url: "https://www.rundeck.com/"
+category: "Workflow Automation"
+tags:
+  - "enterprise"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rundeck.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.rundeck.com/>\n- Repository: <https://github.com/rundeck/rundeck>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

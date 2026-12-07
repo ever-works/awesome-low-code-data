@@ -1,0 +1,10 @@
+name: "Grist"
+description: "Relational spreadsheet that combines database structure with Python formulas, widgets and access rules."
+source_url: "https://www.getgrist.com/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getgrist.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.getgrist.com/>\n- Repository: <https://github.com/gristlabs/grist-core>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

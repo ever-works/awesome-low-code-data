@@ -1,0 +1,10 @@
+name: "Bardeen"
+description: "Agentic web scraper that sources leads, qualifies them with AI and enriches them with contact details."
+source_url: "https://www.bardeen.ai/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bardeen.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.bardeen.ai/>\n"
+updated_at: "2026-12-07 17:29"

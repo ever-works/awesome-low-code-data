@@ -1,0 +1,9 @@
+name: "Basin"
+description: "Form backend that handles submissions, spam filtering and notifications for static sites."
+source_url: "https://usebasin.com/"
+category: "Form & Portal Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/usebasin.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://usebasin.com/>\n"
+updated_at: "2026-12-07 17:29"

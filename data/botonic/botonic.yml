@@ -1,0 +1,9 @@
+name: "Botonic"
+description: "Open-source framework for building chatbots with React for messaging channels and web."
+source_url: "https://botonic.io/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/botonic.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://botonic.io/>\n- Repository: <https://github.com/hubtype/botonic>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

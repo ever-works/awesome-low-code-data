@@ -1,0 +1,10 @@
+name: "Apache Causeway"
+description: "Apache framework for rapid development of domain-driven Java apps, generating the UI from the domain model."
+source_url: "https://causeway.apache.org/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "java"
+icon_url: "https://icons.duckduckgo.com/ip3/causeway.apache.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://causeway.apache.org/>\n- Repository: <https://github.com/apache/causeway>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

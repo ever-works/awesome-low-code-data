@@ -1,0 +1,10 @@
+name: "Directus"
+description: "Open-source data platform that wraps any SQL database with an API and an admin app."
+source_url: "https://directus.com/"
+category: "Open-Source Low-Code"
+tags:
+  - "headless-cms"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/directus.com.ico"
+markdown: "## Links\n\n- Website: <https://directus.com/>\n- Repository: <https://github.com/directus/directus>\n"
+updated_at: "2026-12-07 17:29"

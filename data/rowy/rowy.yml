@@ -1,0 +1,9 @@
+name: "Rowy"
+description: "Open-source spreadsheet-style interface for managing Firestore data and writing cloud functions."
+source_url: "https://www.rowy.io/"
+category: "Internal Tool Builders"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rowy.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.rowy.io/>\n- Repository: <https://github.com/buildship-ai/rowy>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

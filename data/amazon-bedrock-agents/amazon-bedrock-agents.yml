@@ -1,0 +1,10 @@
+name: "Amazon Bedrock Agents"
+description: "AWS capability for building AI agents that plan tasks and call company APIs using foundation models."
+source_url: "https://aws.amazon.com/bedrock/agents/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://aws.amazon.com/bedrock/agents/>\n"
+updated_at: "2026-12-07 17:29"

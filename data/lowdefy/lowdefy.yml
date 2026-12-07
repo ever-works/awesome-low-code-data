@@ -1,0 +1,10 @@
+name: "Lowdefy"
+description: "Open-source framework for building web apps, dashboards and admin panels from YAML or JSON configuration."
+source_url: "https://lowdefy.com/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/lowdefy.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://lowdefy.com/>\n- Repository: <https://github.com/lowdefy/lowdefy>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

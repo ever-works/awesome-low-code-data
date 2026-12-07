@@ -1,0 +1,11 @@
+name: "AnythingLLM"
+description: "Open-source app for chatting with documents and building agents using local or hosted language models."
+source_url: "https://anythingllm.com/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/anythingllm.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://anythingllm.com/>\n- Repository: <https://github.com/Mintplex-Labs/anything-llm>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

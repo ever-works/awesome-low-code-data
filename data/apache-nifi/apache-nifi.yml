@@ -1,0 +1,10 @@
+name: "Apache NiFi"
+description: "Apache project with a web UI for designing and monitoring automated data flows between systems."
+source_url: "https://nifi.apache.org/"
+category: "Workflow Automation"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/nifi.apache.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nifi.apache.org/>\n- Repository: <https://github.com/apache/nifi>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

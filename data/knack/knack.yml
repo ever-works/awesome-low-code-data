@@ -1,0 +1,9 @@
+name: "Knack"
+description: "No-code tool for turning a database into custom web apps with user roles and forms."
+source_url: "https://www.knack.com/"
+category: "No-Code App Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.knack.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.knack.com/>\n"
+updated_at: "2026-12-07 17:29"

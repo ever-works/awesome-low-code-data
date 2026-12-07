@@ -1,0 +1,9 @@
+name: "Odoo Studio"
+description: "Odoo's customization tool for adding fields, views and automated actions to Odoo apps without code."
+source_url: "https://www.odoo.com/app/studio"
+category: "Low-Code Application Platforms"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.odoo.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.odoo.com/app/studio>\n"
+updated_at: "2026-12-07 17:29"

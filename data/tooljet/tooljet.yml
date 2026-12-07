@@ -1,0 +1,10 @@
+name: "ToolJet"
+description: "Open-source platform for building internal tools and business apps with a visual builder and many data connectors."
+source_url: "https://www.tooljet.com/"
+category: "Internal Tool Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tooljet.com.ico"
+markdown: "## Details\n\n- Builds: Internal tools\n- Deployment: Cloud, self-hosted\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.tooljet.com/>\n- Repository: <https://github.com/ToolJet/ToolJet>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:29"

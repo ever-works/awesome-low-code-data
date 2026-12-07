@@ -1,0 +1,10 @@
+name: "Pipedream"
+description: "Workflow platform that mixes pre-built app triggers with Node.js, Python and other code steps."
+source_url: "https://pipedream.com/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/pipedream.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://pipedream.com/>\n"
+updated_at: "2026-12-07 17:29"

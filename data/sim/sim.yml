@@ -1,0 +1,10 @@
+name: "Sim"
+description: "Open-source AI workspace that turns company workflows into background agents, with 280+ integrations, major model support and self-hosting."
+source_url: "https://www.sim.ai/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sim.ai.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.sim.ai/>\n- Repository: <https://github.com/simstudioai/sim>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

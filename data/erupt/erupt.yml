@@ -1,0 +1,10 @@
+name: "Erupt"
+description: "Open-source Java framework that builds admin back ends and data management pages from annotated classes."
+source_url: "https://www.erupt.xyz/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "java"
+icon_url: "https://icons.duckduckgo.com/ip3/www.erupt.xyz.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.erupt.xyz/>\n- Repository: <https://github.com/erupts/erupt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

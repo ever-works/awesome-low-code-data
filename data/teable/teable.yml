@@ -1,0 +1,10 @@
+name: "Teable"
+description: "No-code database built on PostgreSQL with spreadsheet views, forms and automation."
+source_url: "https://teable.ai/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/teable.ai.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://teable.ai/>\n- Repository: <https://github.com/teableio/teable>\n"
+updated_at: "2026-12-07 17:29"

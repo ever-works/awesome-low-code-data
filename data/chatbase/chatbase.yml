@@ -1,0 +1,10 @@
+name: "Chatbase"
+description: "Tool for training a chatbot on your own data and embedding it on a website."
+source_url: "https://www.chatbase.co/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.chatbase.co.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.chatbase.co/>\n"
+updated_at: "2026-12-07 17:29"

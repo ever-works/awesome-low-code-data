@@ -1,0 +1,11 @@
+name: "Zapier"
+description: "Automation service that connects thousands of web apps through triggers and actions, with agents and tables."
+source_url: "https://zapier.com/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/zapier.com.ico"
+markdown: "## Details\n\n- Builds: Workflows\n- Deployment: Cloud\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://zapier.com/>\n"
+updated_at: "2026-12-07 17:29"

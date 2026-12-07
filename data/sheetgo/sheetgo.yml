@@ -1,0 +1,9 @@
+name: "Sheetgo"
+description: "Tool for connecting spreadsheets and automating data flows between them."
+source_url: "https://www.sheetgo.com/"
+category: "Workflow Automation"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sheetgo.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.sheetgo.com/>\n"
+updated_at: "2026-12-07 17:29"

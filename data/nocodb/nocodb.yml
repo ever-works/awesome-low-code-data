@@ -1,0 +1,10 @@
+name: "NocoDB"
+description: "Open-source Airtable-style interface for SQL databases with views, forms and REST APIs."
+source_url: "https://nocodb.com/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/nocodb.com.ico"
+markdown: "## Details\n\n- Builds: Databases\n- Deployment: Cloud, self-hosted\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nocodb.com/>\n- Repository: <https://github.com/nocodb/nocodb>\n"
+updated_at: "2026-12-07 17:29"

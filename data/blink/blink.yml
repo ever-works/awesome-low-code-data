@@ -1,0 +1,10 @@
+name: "Blink"
+description: "AI builder that generates full-stack apps with database and auth from prompts."
+source_url: "https://blink.new/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/blink.new.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://blink.new/>\n"
+updated_at: "2026-12-07 17:29"

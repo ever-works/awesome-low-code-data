@@ -1,0 +1,10 @@
+name: "Google AI Studio"
+description: "Google's browser tool for prompting Gemini models, with a build mode that generates small web apps."
+source_url: "https://aistudio.google.com/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://aistudio.google.com/>\n"
+updated_at: "2026-12-07 17:29"

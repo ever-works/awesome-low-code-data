@@ -1,0 +1,10 @@
+name: "Typebot"
+description: "Open-source chatbot builder for creating conversational forms and flows that embed in sites."
+source_url: "https://typebot.com/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/typebot.com.ico"
+markdown: "## Links\n\n- Website: <https://typebot.com/>\n- Repository: <https://github.com/baptisteArno/typebot.io>\n"
+updated_at: "2026-12-07 17:29"

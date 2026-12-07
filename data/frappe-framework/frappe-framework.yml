@@ -1,0 +1,10 @@
+name: "Frappe Framework"
+description: "Open-source full-stack web framework behind ERPNext, with metadata-driven doctypes and a built-in admin desk."
+source_url: "https://frappe.io/framework"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/frappe.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://frappe.io/framework>\n- Repository: <https://github.com/frappe/frappe>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:29"

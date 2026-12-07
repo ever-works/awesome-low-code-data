@@ -1,0 +1,10 @@
+name: "Microsoft Power Apps"
+description: "Microsoft's low-code tool for building canvas and model-driven business apps that connect to Dataverse and many data sources."
+source_url: "https://www.microsoft.com/en-us/power-platform/products/power-apps"
+category: "Low-Code Application Platforms"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.microsoft.com/en-us/power-platform/products/power-apps>\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "Dialogflow"
+description: "Google Cloud service for building conversational agents with a visual flow builder and intent handling."
+source_url: "https://cloud.google.com/dialogflow"
+category: "Chatbot & Agent Builders"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://cloud.google.com/dialogflow>\n"
+updated_at: "2026-12-07 17:29"

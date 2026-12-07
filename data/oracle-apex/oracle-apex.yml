@@ -1,0 +1,9 @@
+name: "Oracle APEX"
+description: "Oracle's low-code framework for building data-driven web apps on top of Oracle Database, with browser-based design tools."
+source_url: "https://apex.oracle.com/"
+category: "Low-Code Application Platforms"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/apex.oracle.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://apex.oracle.com/>\n"
+updated_at: "2026-12-07 17:29"

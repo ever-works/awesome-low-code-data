@@ -1,0 +1,9 @@
+name: "Thunkable"
+description: "Drag-and-drop builder for native iOS and Android apps with a block-based logic editor."
+source_url: "https://thunkable.com/"
+category: "Mobile App Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/thunkable.com.ico"
+markdown: "## Details\n\n- Builds: Mobile apps\n- Deployment: Cloud\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://thunkable.com/>\n"
+updated_at: "2026-12-07 17:29"

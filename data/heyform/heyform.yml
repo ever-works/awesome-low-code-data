@@ -1,0 +1,10 @@
+name: "HeyForm"
+description: "Open-source conversational form builder with logic and analytics."
+source_url: "https://heyform.net/"
+category: "Form & Portal Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/heyform.net.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://heyform.net/>\n- Repository: <https://github.com/heyform/heyform>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:29"

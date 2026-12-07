@@ -1,0 +1,10 @@
+name: "Corteza"
+description: "Open-source low-code platform for building business applications such as CRM and case management."
+source_url: "https://cortezaproject.org/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/cortezaproject.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cortezaproject.org/>\n- Repository: <https://github.com/cortezaproject/corteza>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "Coda"
+description: "Document tool that mixes text, tables, buttons and formulas to build lightweight apps and workflows."
+source_url: "https://coda.io/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/coda.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://coda.io/>\n"
+updated_at: "2026-12-07 17:29"

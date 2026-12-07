@@ -1,0 +1,10 @@
+name: "Appsmith"
+description: "Open-source platform for building admin panels and internal apps with widgets, queries and JavaScript."
+source_url: "https://www.appsmith.com/"
+category: "Internal Tool Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.appsmith.com.ico"
+markdown: "## Details\n\n- Builds: Internal tools\n- Deployment: Cloud, self-hosted\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.appsmith.com/>\n- Repository: <https://github.com/appsmithorg/appsmith>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

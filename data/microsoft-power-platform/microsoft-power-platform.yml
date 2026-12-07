@@ -1,0 +1,10 @@
+name: "Microsoft Power Platform"
+description: "Microsoft suite covering Power Apps, Power Automate, Power BI and Copilot Studio for building apps, automations and reports."
+source_url: "https://www.microsoft.com/en-us/power-platform"
+category: "Enterprise Low-Code"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.microsoft.com/en-us/power-platform>\n"
+updated_at: "2026-12-07 17:29"

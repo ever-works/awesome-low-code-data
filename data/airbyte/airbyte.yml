@@ -1,0 +1,10 @@
+name: "Airbyte"
+description: "Open-source data integration platform with a connector catalog and a no-code connector builder."
+source_url: "https://airbyte.com/"
+category: "Workflow Automation"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/airbyte.com.ico"
+markdown: "## Links\n\n- Website: <https://airbyte.com/>\n- Repository: <https://github.com/airbytehq/airbyte>\n"
+updated_at: "2026-12-07 17:29"

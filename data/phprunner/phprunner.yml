@@ -1,0 +1,9 @@
+name: "PHPRunner"
+description: "Desktop tool that generates PHP web apps from databases and spreadsheets."
+source_url: "https://xlinesoft.com/phprunner/"
+category: "Low-Code Application Platforms"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/xlinesoft.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://xlinesoft.com/phprunner/>\n"
+updated_at: "2026-12-07 17:29"

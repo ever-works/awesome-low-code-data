@@ -1,0 +1,10 @@
+name: "Base44"
+description: "AI builder that turns a description into a working app with database, auth and hosting included."
+source_url: "https://base44.com/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/base44.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://base44.com/>\n"
+updated_at: "2026-12-07 17:29"

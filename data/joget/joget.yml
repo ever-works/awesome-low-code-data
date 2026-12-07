@@ -1,0 +1,10 @@
+name: "Joget"
+description: "Open-source platform for building workflow, process and business apps with a visual designer."
+source_url: "https://www.joget.org/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.joget.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.joget.org/>\n- Repository: <https://github.com/jogetworkflow/jw-community>\n"
+updated_at: "2026-12-07 17:29"

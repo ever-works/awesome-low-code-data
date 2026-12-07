@@ -1,0 +1,10 @@
+name: "Strapi"
+description: "Open-source headless CMS for defining content types and getting an API and admin panel without writing back-end code."
+source_url: "https://strapi.io/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "headless-cms"
+icon_url: "https://icons.duckduckgo.com/ip3/strapi.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://strapi.io/>\n- Repository: <https://github.com/strapi/strapi>\n"
+updated_at: "2026-12-07 17:29"

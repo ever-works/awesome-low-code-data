@@ -1,0 +1,9 @@
+name: "Form.io"
+description: "Form and API data management platform with an open-source core and builder."
+source_url: "https://form.io/"
+category: "Form & Portal Builders"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/form.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://form.io/>\n- Repository: <https://github.com/formio/formio>\n\nLicense: OSL-3.0.\n"
+updated_at: "2026-12-07 17:29"

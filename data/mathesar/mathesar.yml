@@ -1,0 +1,10 @@
+name: "Mathesar"
+description: "Open-source spreadsheet-like interface for working with PostgreSQL data, aimed at non-technical users."
+source_url: "https://mathesar.org/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/mathesar.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mathesar.org/>\n- Repository: <https://github.com/mathesar-foundation/mathesar>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:29"

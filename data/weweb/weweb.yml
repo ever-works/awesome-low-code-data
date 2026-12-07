@@ -1,0 +1,9 @@
+name: "WeWeb"
+description: "Visual front-end builder for web apps that connects to back ends such as Xano and Supabase."
+source_url: "https://www.weweb.io/"
+category: "No-Code App Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.weweb.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.weweb.io/>\n"
+updated_at: "2026-12-07 17:29"

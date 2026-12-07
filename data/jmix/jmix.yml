@@ -1,0 +1,10 @@
+name: "Jmix"
+description: "Rapid application development platform for Java and Spring Boot with a visual studio and generated UI."
+source_url: "https://www.jmix.io/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+  - "java"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jmix.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.jmix.io/>\n- Repository: <https://github.com/jmix-framework/jmix>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:29"

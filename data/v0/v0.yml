@@ -1,0 +1,10 @@
+name: "v0"
+description: "Vercel's AI tool that generates UI components and full web apps from prompts."
+source_url: "https://v0.app/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/v0.app.ico"
+markdown: "## Details\n\n- Builds: Web apps, UI\n- Deployment: Cloud\n\n## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://v0.app/>\n"
+updated_at: "2026-12-07 17:29"

@@ -1,0 +1,10 @@
+name: "NocoBase"
+description: "Open-source no-code platform built around plugins for creating data models, interfaces and workflows."
+source_url: "https://www.nocobase.com/"
+category: "Open-Source Low-Code"
+tags:
+  - "self-hosted"
+  - "source-available"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nocobase.com.ico"
+markdown: "## Links\n\n- Website: <https://www.nocobase.com/>\n- Repository: <https://github.com/nocobase/nocobase>\n"
+updated_at: "2026-12-07 17:29"

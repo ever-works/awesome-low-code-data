@@ -1,0 +1,9 @@
+name: "Formcarry"
+description: "Form backend service that handles submissions for any site."
+source_url: "https://formcarry.com/"
+category: "Form & Portal Builders"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/formcarry.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://formcarry.com/>\n"
+updated_at: "2026-12-07 17:29"

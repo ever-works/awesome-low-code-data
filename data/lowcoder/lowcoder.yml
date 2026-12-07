@@ -1,0 +1,9 @@
+name: "Lowcoder"
+description: "Open-source platform for building internal tools and apps with a component editor and queries."
+source_url: "https://www.lowcoder.cloud/"
+category: "Open-Source Low-Code"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lowcoder.cloud.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.lowcoder.cloud/>\n- Repository: <https://github.com/lowcoder-org/lowcoder>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:29"

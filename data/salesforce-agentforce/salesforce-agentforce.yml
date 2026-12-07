@@ -1,0 +1,10 @@
+name: "Salesforce Agentforce"
+description: "Salesforce's platform for building and deploying AI agents that work on CRM data and workflows."
+source_url: "https://www.salesforce.com/agentforce/"
+category: "Chatbot & Agent Builders"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesforce.com.ico"
+markdown: "## Pricing\n\nContact Sales.\n\n## Links\n\n- Website: <https://www.salesforce.com/agentforce/>\n"
+updated_at: "2026-12-07 17:29"

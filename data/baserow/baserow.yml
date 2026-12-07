@@ -1,0 +1,10 @@
+name: "Baserow"
+description: "Open-source no-code database and application builder with an API and a spreadsheet-like interface."
+source_url: "https://baserow.io/"
+category: "Database & Spreadsheet Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/baserow.io.ico"
+markdown: "## Details\n\n- Builds: Databases, apps\n- Deployment: Cloud, self-hosted\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://baserow.io/>\n- Repository: <https://github.com/baserow/baserow>\n"
+updated_at: "2026-12-07 17:29"

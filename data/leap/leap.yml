@@ -1,0 +1,10 @@
+name: "Leap"
+description: "AI tool that builds full-stack apps and deploys them with a back end from prompts."
+source_url: "https://leap.new/"
+category: "AI App Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/leap.new.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://leap.new/>\n"
+updated_at: "2026-12-07 17:29"

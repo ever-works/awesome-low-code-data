@@ -1,0 +1,9 @@
+name: "Unito"
+description: "Two-way sync tool for work management apps such as Jira, Asana and Trello."
+source_url: "https://unito.io/"
+category: "Workflow Automation"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/unito.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://unito.io/>\n"
+updated_at: "2026-12-07 17:29"
