@@ -1,18 +1,21 @@
-company_name: "Awesome Low-Code"
+company_name: Awesome Low-Code
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome Low-Code"
-initial_prompt: "A curated directory of low-code and no-code platforms: app builders, workflow automation, database apps, mobile app builders, internal tool builders, AI app builders and open-source low-code. Categories: Low-Code Application Platforms, No-Code App Builders, Workflow Automation, Database & Spreadsheet Apps, Mobile App Builders, Internal Tool Builders, AI App Builders, Open-Source Low-Code, Form & Portal Builders, Enterprise Low-Code, Website & Landing Page Builders, Chatbot & Agent Builders. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-low-code-website"
-company_website: "https://low-code.ever.works"
+name: Awesome Low-Code
+initial_prompt: "A curated directory of low-code and no-code platforms: app
+  builders, workflow automation, database apps, mobile app builders, internal
+  tool builders, AI app builders and open-source low-code. Categories: Low-Code
+  Application Platforms, No-Code App Builders, Workflow Automation, Database &
+  Spreadsheet Apps, Mobile App Builders, Internal Tool Builders, AI App
+  Builders, Open-Source Low-Code, Form & Portal Builders, Enterprise Low-Code,
+  Website & Landing Page Builders, Chatbot & Agent Builders. For every item
+  capture the official website, a short factual description written fresh, the
+  pricing model, and for open-source items the repository and license."
+website_repo: ever-works/awesome-low-code-website
+company_website: https://low-code.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +27,12 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "Low-Code & No-Code"
-    hero_title: "Build Apps and Workflows"
-    hero_title_gradient: "With Little or No Code"
-    hero_description: "A curated directory of low-code and no-code platforms: app builders, workflow automation, database apps, mobile app builders, internal tool builders, AI app builders and open-source low-code."
+    hero_badge_text: Low-Code & No-Code
+    hero_title: Build Apps and Workflows
+    hero_title_gradient: With Little or No Code
+    hero_description: "A curated directory of low-code and no-code platforms: app
+      builders, workflow automation, database apps, mobile app builders,
+      internal tool builders, AI app builders and open-source low-code."
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +42,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
