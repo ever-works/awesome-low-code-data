@@ -1,0 +1,10 @@
+name: "Orkas"
+description: "Open-source desktop AI workspace that builds editable browser-compatible apps, such as quote calculators, from a brief and supplied files."
+source_url: "https://orkas.ai/use/build-apps/?source=gh_everlowcode"
+category: "AI App Builders"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://orkas.ai/res/orkas.png"
+markdown: "## Pricing\n\nThe desktop app is free under MIT. Model use may incur provider fees. Optional hosted publishing requires an eligible plan. Published browser apps cannot access the desktop AI runtime, local files or connectors.\n\n## Links\n\n- Website: <https://orkas.ai/use/build-apps/?source=gh_everlowcode>\n- Repository: <https://github.com/Orkas-AI/Orkas>\n"
+updated_at: "2026-12-10 08:14"
